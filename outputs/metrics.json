@@ -1,0 +1,11 @@
+{
+  "transfers": 1000,
+  "seconds": 3.724,
+  "transfers_per_second": 268.5,
+  "invariant": {
+    "entries": 1000,
+    "sum_of_balances_minor": 0,
+    "double_entry_balanced": true
+  },
+  "balance_minor": 100000
+}
